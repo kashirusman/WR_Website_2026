@@ -42,13 +42,13 @@ function CountUp({ value, duration = 2200 }: { value: string; duration?: number 
 /* ── Trail image sources (half-size) ─────────────────────────────── */
 const TRAIL_IMAGES = [
   { src: "/images/timeline/2006.png",   w: 110, h: 74  },
-  { src: "/images/timeline/2012.png",   w: 130, h: 87  },
-  { src: "/images/timeline/2017.png",   w: 90,  h: 60  },
-  { src: "/images/timeline/2009.png",   w: 75,  h: 50  },
-  { src: "/images/timeline/2019.png",   w: 140, h: 94  },
-  { src: "/images/timeline/2020.png",   w: 105, h: 70  },
-  { src: "/images/timeline/2016-b.png", w: 80,  h: 54  },
-  { src: "/images/timeline/2011.png",   w: 95,  h: 64  },
+  { src: "/images/timeline/2012.jpg",   w: 130, h: 87  },
+  { src: "/images/timeline/2017.jpg",   w: 90,  h: 60  },
+  { src: "/images/timeline/2009.jpg",   w: 75,  h: 50  },
+  { src: "/images/timeline/2019.jpg",   w: 140, h: 94  },
+  { src: "/images/timeline/2020.jpg",   w: 105, h: 70  },
+  { src: "/images/timeline/2016-b.jpg", w: 80,  h: 54  },
+  { src: "/images/timeline/2011.jpg",   w: 95,  h: 64  },
 ] as const;
 
 interface TrailItem {
