@@ -1,6 +1,7 @@
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
+import FilmSection from "@/components/sections/FilmSection";
 import Statement from "@/components/sections/Statement";
 import Metrics from "@/components/sections/Metrics";
 import Work from "@/components/sections/Work";
@@ -16,6 +17,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <FilmSection />
         <Framework />
         <Ecosystem />
         <Statement />
